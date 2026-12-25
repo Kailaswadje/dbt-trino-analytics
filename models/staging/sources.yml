@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: tpch
+    database: tpch
+    schema: tiny
+    description: Built-in TPC-H sample data (scale factor tiny) from the Trino tpch connector.
+    tables:
+      - name: customer
+      - name: orders
+      - name: lineitem
+      - name: nation
+      - name: region

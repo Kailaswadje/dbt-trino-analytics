@@ -1,0 +1,13 @@
+# Local demo profile: Trino in Docker, no auth. Reads tpch, writes to the memory catalog.
+analytics:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      method: none
+      user: dbt
+      host: localhost
+      port: 8082
+      database: memory
+      schema: analytics
+      threads: 1
